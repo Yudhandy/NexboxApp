@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"nexboxproject","appId":"1:25491143657:android:09c0d50061fbe22b3fe978","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"nexboxproject","configurations":{"android":"1:25491143657:android:09c0d50061fbe22b3fe978","web":"1:25491143657:web:a63a18357cd2cd483fe978"}}}}}}
